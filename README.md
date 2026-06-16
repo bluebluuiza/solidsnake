@@ -1,6 +1,6 @@
-## Synopsis
+# Neurosyn
 
-This is a website powering an [online demonstration](https://fhir-formats.github.io) of the [FHIR Formats Lua library](https://github.com/vadi2/fhir-formats).
+This is a website powering an [online demonstration](https://Neurosyn) of the [FHIR Formats Lua library](https://github.com/vadi2/fhir-formats).
 
 ## Motivation
 
