@@ -1,4 +1,4 @@
-# Neurosyn
+# aws-sam-webpack-typescript
 
 This is a website powering an [online demonstration](https://Neurosyn) of the [FHIR Formats Lua library](https://github.com/vadi2/fhir-formats).
 
